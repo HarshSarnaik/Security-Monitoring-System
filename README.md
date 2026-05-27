@@ -385,7 +385,7 @@ http://localhost:8000/alerts
 
 # Author
 
-Harsh Sarnaik
+Harsh Sharadrao Sarnaik
 
 GitHub:
 
