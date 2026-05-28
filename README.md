@@ -85,11 +85,11 @@ Example:
 
 ```text
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ Security Monitor            ┃
+┃ Security Monitor             ┃
 ┣━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━┫
-┃ Sensor   ┃ Value   ┃ Status ┃
+┃ Sensor   ┃ Value   ┃ Status  ┃
 ┣━━━━━━━━━━╋━━━━━━━━━╋━━━━━━━━━┫
-┃ camera   ┃ unknown ┃ DANGER ┃
+┃ camera   ┃ unknown ┃ DANGER  ┃
 ┗━━━━━━━━━━┻━━━━━━━━━┻━━━━━━━━━┛
 ```
 
